@@ -3,7 +3,7 @@ Welcome to the hello-word wiki!
 = 第五章心得=
 ==XXXX心得==
 11111
-==XXXX心得==
+==XXXX心得2==
 22222
 
 
